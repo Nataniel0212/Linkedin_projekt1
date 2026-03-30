@@ -39,6 +39,7 @@
       <div class="nav-links">
         <a href="#hero" class="nav-link active" data-section="hero">Hem</a>
         <a href="#about" class="nav-link" data-section="about">Om mig</a>
+        <a href="#showcase" class="nav-link" data-section="showcase">Showcase</a>
         <a href="#skills" class="nav-link" data-section="skills">Skills</a>
         <a href="#projects" class="nav-link" data-section="projects">Projekt</a>
         <a href="#contact" class="nav-link" data-section="contact">Kontakt</a>
@@ -69,41 +70,54 @@
     <div class="mobile-menu-links">
       <a href="#hero" class="mobile-link">Hem</a>
       <a href="#about" class="mobile-link">Om mig</a>
+      <a href="#showcase" class="mobile-link">Showcase</a>
       <a href="#skills" class="mobile-link">Skills</a>
       <a href="#projects" class="mobile-link">Projekt</a>
       <a href="#contact" class="mobile-link">Kontakt</a>
     </div>
   </div>
 
-  <!-- Hero Section -->
+  <!-- ============================================
+       HERO — Multi-layer parallax
+       ============================================ -->
   <section class="hero" id="hero">
     <div class="hero-bg">
-      <div class="gradient-orb orb-1"></div>
-      <div class="gradient-orb orb-2"></div>
-      <div class="gradient-orb orb-3"></div>
+      <div class="parallax-layer" data-speed="0.1">
+        <div class="gradient-orb orb-1"></div>
+      </div>
+      <div class="parallax-layer" data-speed="0.25">
+        <div class="gradient-orb orb-2"></div>
+      </div>
+      <div class="parallax-layer" data-speed="0.4">
+        <div class="gradient-orb orb-3"></div>
+      </div>
+      <div class="parallax-layer" data-speed="0.15">
+        <div class="hero-grid-lines"></div>
+      </div>
     </div>
-    <div class="hero-content">
-      <div class="hero-badge reveal-up">
+
+    <div class="hero-content" data-speed="0.3">
+      <div class="hero-badge scroll-fade">
         <span class="badge-dot"></span>
         Tillgänglig för uppdrag
       </div>
       <h1 class="hero-title">
-        <span class="title-line reveal-up">
-          <span class="title-word">Jag</span>
-          <span class="title-word">skapar</span>
+        <span class="title-line">
+          <span class="title-word scrub-word" data-delay="0">Jag</span>
+          <span class="title-word scrub-word" data-delay="1">skapar</span>
         </span>
-        <span class="title-line reveal-up">
-          <span class="title-word gradient-text">digitala</span>
+        <span class="title-line">
+          <span class="title-word scrub-word gradient-text" data-delay="2">digitala</span>
         </span>
-        <span class="title-line reveal-up">
-          <span class="title-word">upplevelser</span>
-          <span class="title-word accent-dot">.</span>
+        <span class="title-line">
+          <span class="title-word scrub-word" data-delay="3">upplevelser</span>
+          <span class="title-word scrub-word accent-dot" data-delay="4">.</span>
         </span>
       </h1>
-      <p class="hero-subtitle reveal-up">
+      <p class="hero-subtitle scroll-fade">
         Frontend-utvecklare med passion för design, animation och användarvänliga gränssnitt som gör intryck.
       </p>
-      <div class="hero-cta reveal-up">
+      <div class="hero-cta scroll-fade">
         <a href="#projects" class="btn btn-primary">
           <span>Se mina projekt</span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -114,7 +128,7 @@
           <span>Kontakta mig</span>
         </a>
       </div>
-      <div class="hero-stats reveal-up">
+      <div class="hero-stats scroll-fade">
         <div class="stat">
           <span class="stat-number" data-target="3">0</span>
           <span class="stat-label">Års erfarenhet</span>
@@ -139,76 +153,181 @@
     </div>
   </section>
 
-  <!-- About Section -->
-  <section class="section about" id="about">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag reveal-up">01 — Om mig</span>
-        <h2 class="section-title reveal-up">
-          Design möter <span class="gradient-text">kod</span>
-        </h2>
+  <!-- ============================================
+       LAPTOP REVEAL — Apple-style scroll-driven
+       ============================================ -->
+  <section class="laptop-section" id="showcase">
+    <div class="laptop-sticky">
+      <div class="laptop-text-track">
+        <div class="laptop-text-slide active" data-step="0">
+          <span class="section-tag">02 — Showcase</span>
+          <h2>Från idé till <span class="gradient-text">pixel</span></h2>
+          <p>Scrolla för att öppna och se magin</p>
+        </div>
+        <div class="laptop-text-slide" data-step="1">
+          <span class="section-tag">Design</span>
+          <h2>Ren, modern <span class="gradient-text">design</span></h2>
+          <p>Varje detalj är noggrant designad för maximal effekt</p>
+        </div>
+        <div class="laptop-text-slide" data-step="2">
+          <span class="section-tag">Kod</span>
+          <h2>Kraftfull <span class="gradient-text">teknik</span></h2>
+          <p>Byggd med de senaste webbteknologierna</p>
+        </div>
+        <div class="laptop-text-slide" data-step="3">
+          <span class="section-tag">Resultat</span>
+          <h2>Enastående <span class="gradient-text">resultat</span></h2>
+          <p>Upplevelser som engagerar och konverterar</p>
+        </div>
       </div>
-      <div class="about-grid">
-        <div class="about-image-wrapper reveal-left">
-          <div class="about-image">
-            <div class="image-placeholder">
-              <div class="placeholder-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                  <path d="M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0zM12 14a7 7 0 0 0-7 7h14a7 7 0 0 0-7-7z"/>
-                </svg>
+      <div class="laptop-device">
+        <div class="laptop-lid" id="laptop-lid">
+          <div class="laptop-screen">
+            <div class="screen-content">
+              <div class="screen-layer" data-step="0">
+                <div class="code-rain">
+                  <span>&lt;div class="hero"&gt;</span>
+                  <span>  const magic = true;</span>
+                  <span>  animation: infinite;</span>
+                  <span>  transform: scale(1);</span>
+                  <span>&lt;/div&gt;</span>
+                </div>
               </div>
-              <span>Ditt foto här</span>
+              <div class="screen-layer" data-step="1">
+                <div class="screen-design-grid">
+                  <div class="design-block b1"></div>
+                  <div class="design-block b2"></div>
+                  <div class="design-block b3"></div>
+                  <div class="design-block b4"></div>
+                  <div class="design-block b5"></div>
+                  <div class="design-block b6"></div>
+                </div>
+              </div>
+              <div class="screen-layer" data-step="2">
+                <div class="screen-terminal">
+                  <div class="terminal-bar">
+                    <span class="t-dot red"></span>
+                    <span class="t-dot yellow"></span>
+                    <span class="t-dot green"></span>
+                  </div>
+                  <div class="terminal-body">
+                    <p><span class="t-prompt">$</span> npm run build</p>
+                    <p class="t-success">✓ Compiled successfully</p>
+                    <p><span class="t-prompt">$</span> npm run deploy</p>
+                    <p class="t-success">✓ Deployed to production</p>
+                  </div>
+                </div>
+              </div>
+              <div class="screen-layer" data-step="3">
+                <div class="screen-metrics">
+                  <div class="metric">
+                    <span class="metric-value">100</span>
+                    <span class="metric-label">Performance</span>
+                    <div class="metric-bar"><div class="metric-fill" style="--w:100%"></div></div>
+                  </div>
+                  <div class="metric">
+                    <span class="metric-value">100</span>
+                    <span class="metric-label">Accessibility</span>
+                    <div class="metric-bar"><div class="metric-fill" style="--w:100%"></div></div>
+                  </div>
+                  <div class="metric">
+                    <span class="metric-value">100</span>
+                    <span class="metric-label">SEO</span>
+                    <div class="metric-bar"><div class="metric-fill" style="--w:100%"></div></div>
+                  </div>
+                </div>
+              </div>
             </div>
-            <div class="image-frame"></div>
-          </div>
-          <div class="about-decoration">
-            <div class="deco-line"></div>
-            <div class="deco-dot"></div>
+            <div class="screen-glare"></div>
           </div>
         </div>
-        <div class="about-content reveal-right">
-          <p class="about-text lead">
-            Jag är en passionerad utvecklare som älskar att skapa vackra, interaktiva webbupplevelser som engagerar och inspirerar.
-          </p>
-          <p class="about-text">
-            Med en stark grund i modern webbutveckling kombinerar jag kreativ design med ren, effektiv kod. Jag tror på att varje pixel räknas och att detaljer gör skillnaden mellan en bra och en enastående webbplats.
-          </p>
-          <p class="about-text">
-            När jag inte kodar utforskar jag nya designtrender, experimenterar med CSS-animationer och bidrar till open source-projekt.
-          </p>
-          <div class="about-highlights">
-            <div class="highlight">
-              <div class="highlight-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
-                </svg>
-              </div>
-              <div>
-                <h4>Clean Code</h4>
-                <p>Strukturerad och underhållbar kod</p>
-              </div>
+        <div class="laptop-base">
+          <div class="laptop-keyboard"></div>
+          <div class="laptop-trackpad"></div>
+        </div>
+        <div class="laptop-shadow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       ABOUT — Zoom-in sticky scroll
+       ============================================ -->
+  <section class="section about-zoom-section" id="about">
+    <div class="about-zoom-sticky">
+      <div class="about-zoom-frame">
+        <div class="about-zoom-content">
+          <div class="about-inner">
+            <div class="section-header">
+              <span class="section-tag scroll-scrub-text">01 — Om mig</span>
+              <h2 class="section-title scroll-scrub-text">
+                Design möter <span class="gradient-text">kod</span>
+              </h2>
             </div>
-            <div class="highlight">
-              <div class="highlight-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <circle cx="12" cy="12" r="10"/>
-                  <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
-                </svg>
+            <div class="about-grid">
+              <div class="about-image-wrapper">
+                <div class="about-image">
+                  <div class="image-placeholder">
+                    <div class="placeholder-icon">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0zM12 14a7 7 0 0 0-7 7h14a7 7 0 0 0-7-7z"/>
+                      </svg>
+                    </div>
+                    <span>Ditt foto här</span>
+                  </div>
+                  <div class="image-frame"></div>
+                </div>
+                <div class="about-decoration">
+                  <div class="deco-line"></div>
+                  <div class="deco-dot"></div>
+                </div>
               </div>
-              <div>
-                <h4>Responsiv Design</h4>
-                <p>Perfekt på alla enheter</p>
-              </div>
-            </div>
-            <div class="highlight">
-              <div class="highlight-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
-                </svg>
-              </div>
-              <div>
-                <h4>Prestanda</h4>
-                <p>Snabb och optimerad</p>
+              <div class="about-content">
+                <p class="about-text lead scroll-scrub-text">
+                  Jag är en passionerad utvecklare som älskar att skapa vackra, interaktiva webbupplevelser som engagerar och inspirerar.
+                </p>
+                <p class="about-text scroll-scrub-text">
+                  Med en stark grund i modern webbutveckling kombinerar jag kreativ design med ren, effektiv kod. Jag tror på att varje pixel räknas och att detaljer gör skillnaden mellan en bra och en enastående webbplats.
+                </p>
+                <p class="about-text scroll-scrub-text">
+                  När jag inte kodar utforskar jag nya designtrender, experimenterar med CSS-animationer och bidrar till open source-projekt.
+                </p>
+                <div class="about-highlights">
+                  <div class="highlight scroll-scrub-text">
+                    <div class="highlight-icon">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                      </svg>
+                    </div>
+                    <div>
+                      <h4>Clean Code</h4>
+                      <p>Strukturerad och underhållbar kod</p>
+                    </div>
+                  </div>
+                  <div class="highlight scroll-scrub-text">
+                    <div class="highlight-icon">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"/>
+                        <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                      </svg>
+                    </div>
+                    <div>
+                      <h4>Responsiv Design</h4>
+                      <p>Perfekt på alla enheter</p>
+                    </div>
+                  </div>
+                  <div class="highlight scroll-scrub-text">
+                    <div class="highlight-icon">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                      </svg>
+                    </div>
+                    <div>
+                      <h4>Prestanda</h4>
+                      <p>Snabb och optimerad</p>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
@@ -217,277 +336,331 @@
     </div>
   </section>
 
-  <!-- Skills Section -->
-  <section class="section skills" id="skills">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag reveal-up">02 — Kompetenser</span>
-        <h2 class="section-title reveal-up">
-          Teknologier jag <span class="gradient-text">behärskar</span>
-        </h2>
+  <!-- ============================================
+       STICKY STORYTELLING — Process
+       ============================================ -->
+  <section class="story-section" id="skills">
+    <div class="story-sticky">
+      <div class="story-bg-track">
+        <div class="story-orb story-orb-1"></div>
+        <div class="story-orb story-orb-2"></div>
       </div>
-      <div class="skills-grid">
-        <div class="skill-card reveal-up" style="--delay: 0">
-          <div class="skill-card-glow"></div>
-          <div class="skill-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path d="M4 4h16v16H4z"/>
-              <path d="M9 9l3 3-3 3"/>
-              <path d="M13 15h3"/>
-            </svg>
+      <div class="story-progress">
+        <div class="story-progress-fill" id="story-progress-fill"></div>
+      </div>
+      <div class="story-counter">
+        <span class="story-current" id="story-current">01</span>
+        <span class="story-divider">/</span>
+        <span class="story-total">04</span>
+      </div>
+      <div class="story-cards-viewport">
+        <div class="story-card" data-story="0">
+          <div class="story-card-visual">
+            <div class="story-icon-wrap">
+              <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="8" y="8" width="48" height="48" rx="8"/>
+                <circle cx="20" cy="20" r="4"/>
+                <circle cx="44" cy="20" r="4"/>
+                <circle cx="20" cy="44" r="4"/>
+                <circle cx="44" cy="44" r="4"/>
+                <path d="M24 20h16M20 24v16M44 24v16M24 44h16" stroke-dasharray="4 4"/>
+              </svg>
+            </div>
+            <div class="story-3d-element" data-rotate="true">
+              <div class="cube">
+                <div class="cube-face front"></div>
+                <div class="cube-face back"></div>
+                <div class="cube-face right"></div>
+                <div class="cube-face left"></div>
+                <div class="cube-face top"></div>
+                <div class="cube-face bottom"></div>
+              </div>
+            </div>
           </div>
-          <h3>HTML5</h3>
-          <p>Semantisk markup och tillgänglighet</p>
-          <div class="skill-level">
-            <div class="skill-bar" style="--width: 95%"></div>
-          </div>
-        </div>
-        <div class="skill-card reveal-up" style="--delay: 1">
-          <div class="skill-card-glow"></div>
-          <div class="skill-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path d="M4 4h16v16H4z"/>
-              <path d="M8 8h3v3H8zM13 13h3v3h-3z"/>
-            </svg>
-          </div>
-          <h3>CSS3</h3>
-          <p>Animationer, Grid & Flexbox</p>
-          <div class="skill-level">
-            <div class="skill-bar" style="--width: 92%"></div>
-          </div>
-        </div>
-        <div class="skill-card reveal-up" style="--delay: 2">
-          <div class="skill-card-glow"></div>
-          <div class="skill-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/>
-              <path d="M8 12l3 3 5-5"/>
-            </svg>
-          </div>
-          <h3>JavaScript</h3>
-          <p>ES6+, DOM, Async/Await</p>
-          <div class="skill-level">
-            <div class="skill-bar" style="--width: 88%"></div>
-          </div>
-        </div>
-        <div class="skill-card reveal-up" style="--delay: 3">
-          <div class="skill-card-glow"></div>
-          <div class="skill-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <circle cx="12" cy="12" r="3"/>
-              <path d="M12 2a10 10 0 0 1 0 20"/>
-              <path d="M12 2a10 10 0 0 0 0 20"/>
-              <path d="M2 12h20"/>
-            </svg>
-          </div>
-          <h3>React</h3>
-          <p>Komponenter, Hooks, State</p>
-          <div class="skill-level">
-            <div class="skill-bar" style="--width: 85%"></div>
+          <div class="story-card-content">
+            <span class="story-step">Steg 01</span>
+            <h3>Planering & <span class="gradient-text">Arkitektur</span></h3>
+            <p>Varje projekt börjar med en grundlig analys. Jag kartlägger krav, definierar arkitekturen och skapar en tydlig plan innan en enda rad kod skrivs.</p>
+            <div class="story-tags">
+              <span>Research</span>
+              <span>Wireframes</span>
+              <span>Prototyper</span>
+            </div>
           </div>
         </div>
-        <div class="skill-card reveal-up" style="--delay: 4">
-          <div class="skill-card-glow"></div>
-          <div class="skill-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path d="M12 2L2 7l10 5 10-5-10-5z"/>
-              <path d="M2 17l10 5 10-5"/>
-              <path d="M2 12l10 5 10-5"/>
-            </svg>
+
+        <div class="story-card" data-story="1">
+          <div class="story-card-visual">
+            <div class="story-icon-wrap">
+              <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M8 16h48v40H8z" rx="4"/>
+                <path d="M8 16l24 20 24-20"/>
+                <rect x="16" y="28" width="12" height="8" rx="2"/>
+                <rect x="36" y="28" width="12" height="8" rx="2"/>
+                <rect x="16" y="40" width="32" height="8" rx="2"/>
+              </svg>
+            </div>
+            <div class="story-3d-element" data-rotate="true">
+              <div class="floating-cards">
+                <div class="f-card f-1"></div>
+                <div class="f-card f-2"></div>
+                <div class="f-card f-3"></div>
+              </div>
+            </div>
           </div>
-          <h3>Node.js</h3>
-          <p>Backend, API:er, Express</p>
-          <div class="skill-level">
-            <div class="skill-bar" style="--width: 80%"></div>
+          <div class="story-card-content">
+            <span class="story-step">Steg 02</span>
+            <h3>Design & <span class="gradient-text">UI/UX</span></h3>
+            <p>Med användarupplevelsen i fokus skapar jag gränssnitt som är både visuellt tilltalande och intuitiva att använda. Pixel-perfekt, alltid.</p>
+            <div class="story-tags">
+              <span>Figma</span>
+              <span>UI Design</span>
+              <span>Animation</span>
+            </div>
           </div>
         </div>
-        <div class="skill-card reveal-up" style="--delay: 5">
-          <div class="skill-card-glow"></div>
-          <div class="skill-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
-            </svg>
+
+        <div class="story-card" data-story="2">
+          <div class="story-card-visual">
+            <div class="story-icon-wrap">
+              <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M20 12l-12 20 12 20"/>
+                <path d="M44 12l12 20-12 20"/>
+                <path d="M36 8L28 56" stroke-dasharray="6 4"/>
+              </svg>
+            </div>
+            <div class="story-3d-element" data-rotate="true">
+              <div class="code-sphere">
+                <div class="sphere-ring r1"></div>
+                <div class="sphere-ring r2"></div>
+                <div class="sphere-ring r3"></div>
+                <div class="sphere-dot"></div>
+              </div>
+            </div>
           </div>
-          <h3>Git</h3>
-          <p>Versionshantering & GitHub</p>
-          <div class="skill-level">
-            <div class="skill-bar" style="--width: 90%"></div>
+          <div class="story-card-content">
+            <span class="story-step">Steg 03</span>
+            <h3>Utveckling & <span class="gradient-text">Kod</span></h3>
+            <p>Ren, effektiv och skalbar kod. Jag bygger med moderna verktyg och best practices för att leverera robusta lösningar.</p>
+            <div class="story-tags">
+              <span>React</span>
+              <span>Node.js</span>
+              <span>TypeScript</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="story-card" data-story="3">
+          <div class="story-card-visual">
+            <div class="story-icon-wrap">
+              <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="32" cy="32" r="24"/>
+                <path d="M20 32l8 8 16-16"/>
+                <path d="M32 8v4M32 52v4M8 32h4M52 32h4" stroke-dasharray="2 2"/>
+              </svg>
+            </div>
+            <div class="story-3d-element" data-rotate="true">
+              <div class="deploy-rings">
+                <div class="d-ring d-1"></div>
+                <div class="d-ring d-2"></div>
+                <div class="d-ring d-3"></div>
+                <div class="d-check">✓</div>
+              </div>
+            </div>
+          </div>
+          <div class="story-card-content">
+            <span class="story-step">Steg 04</span>
+            <h3>Deploy & <span class="gradient-text">Lansering</span></h3>
+            <p>Optimering, testning och deployment. Jag säkerställer att allt fungerar perfekt innan lansering och följer upp med löpande support.</p>
+            <div class="story-tags">
+              <span>CI/CD</span>
+              <span>Testing</span>
+              <span>Monitoring</span>
+            </div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Projects Section -->
+  <!-- ============================================
+       PROJECTS — 3D scroll perspective
+       ============================================ -->
   <section class="section projects" id="projects">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag reveal-up">03 — Projekt</span>
-        <h2 class="section-title reveal-up">
+        <span class="section-tag scroll-scrub-text">03 — Projekt</span>
+        <h2 class="section-title scroll-scrub-text">
           Utvalda <span class="gradient-text">arbeten</span>
         </h2>
       </div>
-      <div class="projects-grid">
-        <!-- Project 1 -->
-        <article class="project-card reveal-up" style="--delay: 0">
-          <div class="project-image">
-            <div class="project-placeholder">
-              <div class="placeholder-pattern">
-                <span></span><span></span><span></span>
-                <span></span><span></span><span></span>
-                <span></span><span></span><span></span>
+      <div class="projects-stack">
+        <article class="project-card-3d" data-project="0">
+          <div class="project-card-inner">
+            <div class="project-image">
+              <div class="project-placeholder">
+                <div class="placeholder-pattern">
+                  <span></span><span></span><span></span>
+                  <span></span><span></span><span></span>
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="placeholder-label">Projekt 1</div>
               </div>
-              <div class="placeholder-label">Projekt 1</div>
+              <div class="project-overlay">
+                <a href="#" class="project-link" aria-label="View project">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                    <polyline points="15 3 21 3 21 9"/>
+                    <line x1="10" y1="14" x2="21" y2="3"/>
+                  </svg>
+                </a>
+                <a href="#" class="project-link" aria-label="View code">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                  </svg>
+                </a>
+              </div>
             </div>
-            <div class="project-overlay">
-              <a href="#" class="project-link" aria-label="View project">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
-                  <polyline points="15 3 21 3 21 9"/>
-                  <line x1="10" y1="14" x2="21" y2="3"/>
-                </svg>
-              </a>
-              <a href="#" class="project-link" aria-label="View code">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
-                </svg>
-              </a>
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+              </div>
+              <h3 class="project-title">E-commerce Dashboard</h3>
+              <p class="project-desc">En modern dashboard med realtidsdata, diagram och responsiv design.</p>
             </div>
-          </div>
-          <div class="project-info">
-            <div class="project-tags">
-              <span class="tag">HTML</span>
-              <span class="tag">CSS</span>
-              <span class="tag">JavaScript</span>
-            </div>
-            <h3 class="project-title">E-commerce Dashboard</h3>
-            <p class="project-desc">En modern dashboard med realtidsdata, diagram och responsiv design.</p>
           </div>
         </article>
 
-        <!-- Project 2 -->
-        <article class="project-card reveal-up" style="--delay: 1">
-          <div class="project-image">
-            <div class="project-placeholder alt-1">
-              <div class="placeholder-pattern">
-                <span></span><span></span><span></span>
-                <span></span><span></span><span></span>
-                <span></span><span></span><span></span>
+        <article class="project-card-3d" data-project="1">
+          <div class="project-card-inner">
+            <div class="project-image">
+              <div class="project-placeholder alt-1">
+                <div class="placeholder-pattern">
+                  <span></span><span></span><span></span>
+                  <span></span><span></span><span></span>
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="placeholder-label">Projekt 2</div>
               </div>
-              <div class="placeholder-label">Projekt 2</div>
+              <div class="project-overlay">
+                <a href="#" class="project-link" aria-label="View project">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                    <polyline points="15 3 21 3 21 9"/>
+                    <line x1="10" y1="14" x2="21" y2="3"/>
+                  </svg>
+                </a>
+                <a href="#" class="project-link" aria-label="View code">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                  </svg>
+                </a>
+              </div>
             </div>
-            <div class="project-overlay">
-              <a href="#" class="project-link" aria-label="View project">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
-                  <polyline points="15 3 21 3 21 9"/>
-                  <line x1="10" y1="14" x2="21" y2="3"/>
-                </svg>
-              </a>
-              <a href="#" class="project-link" aria-label="View code">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
-                </svg>
-              </a>
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="tag">React</span>
+                <span class="tag">API</span>
+                <span class="tag">CSS</span>
+              </div>
+              <h3 class="project-title">Väder-applikation</h3>
+              <p class="project-desc">Realtidsväder med vackra animationer baserat på väderförhållanden.</p>
             </div>
-          </div>
-          <div class="project-info">
-            <div class="project-tags">
-              <span class="tag">React</span>
-              <span class="tag">API</span>
-              <span class="tag">CSS</span>
-            </div>
-            <h3 class="project-title">Väder-applikation</h3>
-            <p class="project-desc">Realtidsväder med vackra animationer baserat på väderförhållanden.</p>
           </div>
         </article>
 
-        <!-- Project 3 -->
-        <article class="project-card reveal-up" style="--delay: 2">
-          <div class="project-image">
-            <div class="project-placeholder alt-2">
-              <div class="placeholder-pattern">
-                <span></span><span></span><span></span>
-                <span></span><span></span><span></span>
-                <span></span><span></span><span></span>
+        <article class="project-card-3d" data-project="2">
+          <div class="project-card-inner">
+            <div class="project-image">
+              <div class="project-placeholder alt-2">
+                <div class="placeholder-pattern">
+                  <span></span><span></span><span></span>
+                  <span></span><span></span><span></span>
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="placeholder-label">Projekt 3</div>
               </div>
-              <div class="placeholder-label">Projekt 3</div>
+              <div class="project-overlay">
+                <a href="#" class="project-link" aria-label="View project">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                    <polyline points="15 3 21 3 21 9"/>
+                    <line x1="10" y1="14" x2="21" y2="3"/>
+                  </svg>
+                </a>
+                <a href="#" class="project-link" aria-label="View code">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                  </svg>
+                </a>
+              </div>
             </div>
-            <div class="project-overlay">
-              <a href="#" class="project-link" aria-label="View project">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
-                  <polyline points="15 3 21 3 21 9"/>
-                  <line x1="10" y1="14" x2="21" y2="3"/>
-                </svg>
-              </a>
-              <a href="#" class="project-link" aria-label="View code">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
-                </svg>
-              </a>
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="tag">Node.js</span>
+                <span class="tag">MongoDB</span>
+                <span class="tag">Express</span>
+              </div>
+              <h3 class="project-title">Socialt Nätverk</h3>
+              <p class="project-desc">Fullstack social plattform med realtids-chat och profilsidor.</p>
             </div>
-          </div>
-          <div class="project-info">
-            <div class="project-tags">
-              <span class="tag">Node.js</span>
-              <span class="tag">MongoDB</span>
-              <span class="tag">Express</span>
-            </div>
-            <h3 class="project-title">Socialt Nätverk</h3>
-            <p class="project-desc">Fullstack social plattform med realtids-chat och profilsidor.</p>
           </div>
         </article>
 
-        <!-- Project 4 -->
-        <article class="project-card reveal-up" style="--delay: 3">
-          <div class="project-image">
-            <div class="project-placeholder alt-3">
-              <div class="placeholder-pattern">
-                <span></span><span></span><span></span>
-                <span></span><span></span><span></span>
-                <span></span><span></span><span></span>
+        <article class="project-card-3d" data-project="3">
+          <div class="project-card-inner">
+            <div class="project-image">
+              <div class="project-placeholder alt-3">
+                <div class="placeholder-pattern">
+                  <span></span><span></span><span></span>
+                  <span></span><span></span><span></span>
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="placeholder-label">Projekt 4</div>
               </div>
-              <div class="placeholder-label">Projekt 4</div>
+              <div class="project-overlay">
+                <a href="#" class="project-link" aria-label="View project">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                    <polyline points="15 3 21 3 21 9"/>
+                    <line x1="10" y1="14" x2="21" y2="3"/>
+                  </svg>
+                </a>
+                <a href="#" class="project-link" aria-label="View code">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                  </svg>
+                </a>
+              </div>
             </div>
-            <div class="project-overlay">
-              <a href="#" class="project-link" aria-label="View project">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
-                  <polyline points="15 3 21 3 21 9"/>
-                  <line x1="10" y1="14" x2="21" y2="3"/>
-                </svg>
-              </a>
-              <a href="#" class="project-link" aria-label="View code">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
-                </svg>
-              </a>
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="tag">Three.js</span>
+                <span class="tag">WebGL</span>
+                <span class="tag">GSAP</span>
+              </div>
+              <h3 class="project-title">3D Portfolio</h3>
+              <p class="project-desc">Interaktiv 3D-upplevelse med partiklar och kameraanimationer.</p>
             </div>
-          </div>
-          <div class="project-info">
-            <div class="project-tags">
-              <span class="tag">Three.js</span>
-              <span class="tag">WebGL</span>
-              <span class="tag">GSAP</span>
-            </div>
-            <h3 class="project-title">3D Portfolio</h3>
-            <p class="project-desc">Interaktiv 3D-upplevelse med partiklar och kameraanimationer.</p>
           </div>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- Contact Section -->
+  <!-- ============================================
+       CONTACT
+       ============================================ -->
   <section class="section contact" id="contact">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag reveal-up">04 — Kontakt</span>
-        <h2 class="section-title reveal-up">
+        <span class="section-tag scroll-scrub-text">04 — Kontakt</span>
+        <h2 class="section-title scroll-scrub-text">
           Låt oss <span class="gradient-text">samarbeta</span>
         </h2>
-        <p class="section-subtitle reveal-up">
+        <p class="section-subtitle scroll-scrub-text">
           Har du ett spännande projekt? Jag vill gärna höra om det.
         </p>
       </div>
